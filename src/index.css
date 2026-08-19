@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans bg-slate-50 dark:bg-obsidian text-slate-900 dark:text-slate-100 min-h-screen overflow-x-hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-300 dark:bg-obsidian-border rounded-full hover:bg-slate-400 dark:hover:bg-slate-700 transition-colors;
+}
+
+/* Custom Utilities */
+.glass-panel {
+  @apply bg-white/80 dark:bg-obsidian-card/80 backdrop-blur-md border border-slate-200/80 dark:border-obsidian-border/80 shadow-xl shadow-slate-200/50 dark:shadow-none;
+}
+
+.glass-panel-hover {
+  @apply transition-all duration-300 hover:border-brand-500/40 hover:shadow-brand-500/10 hover:-translate-y-0.5;
+}
+
+.glow-emerald {
+  box-shadow: 0 0 35px -5px rgba(16, 185, 129, 0.25);
+}
+
+.grid-pattern {
+  background-size: 32px 32px;
+  background-image: 
+    linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+}
+
+.dark .grid-pattern {
+  background-image: 
+    linear-gradient(to right, rgba(36, 48, 73, 0.25) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(36, 48, 73, 0.25) 1px, transparent 1px);
+}
